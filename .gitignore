@@ -1,0 +1,22 @@
+# Environment
+.env
+.env.*
+
+# Dependencies
+/vendor/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
